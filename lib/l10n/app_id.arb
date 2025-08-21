@@ -1,0 +1,19 @@
+{
+    "onboarding_title": "Selamat Datang di E-Approval Mobile",
+    "welcome_to_kb": "Selamat datang di",
+    "error_nip": "NIP tidak boleh kosong",
+    "error_pass": "Kata sandi tidak boleh kosong",
+    "forgot_text":"Lupa Kata sandi",
+    "forgot_desc":"Pesan ini akan dikirimkan melalui email untuk verifikasi lupa kata sandi dalam bentuk tautan. dimohon untuk cek email anda sekarang",
+    "email":"Input E-Mail",
+    "verif_email":"Kirim Email verifikasi",
+    "sign_in": "Masuk",
+    "nip_text": "NIP/ID Karyawan",
+    "enter_pass": "Masukkan Kata sandi",
+    "greeting_text": "Selamat Sore",
+    "approval_text": "Permintaan approval",
+    "log_out": "Keluar",
+    "description_approval": "Marcokolo telah mengajukan cuti dan membutuhkan persetujuan, klik untuk detail lebih lanjut",
+    "approve_text": "Setujui",
+    "reject": "Tolak"
+}

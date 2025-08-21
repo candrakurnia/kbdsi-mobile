@@ -1,0 +1,15 @@
+{
+  "success": true,
+  "data": {
+    "tokenType": "Bearer",
+    "accessToken": "dummyAccessToken",
+    "expiresIn": 3600,
+    "refreshToken": "dummyRefreshToken",
+    "roles": ["ADMIN"],
+    "permissions": ["VIEW_DASHBOARD"],
+    "profile": {
+      "fullName": "John Doe",
+      "email": "john@example.com"
+    }
+  }
+}

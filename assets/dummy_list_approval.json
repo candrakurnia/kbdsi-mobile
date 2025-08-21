@@ -1,0 +1,145 @@
+{
+  "success": true,
+  "data": [
+    {
+      "status": "Urgent",
+      "nameUser": "Candra Kur",
+      "description": "Candra Kur has applied for leave and needs approval, click for more details",
+      "applyTime": "1970-01-01T00:00:00.000Z",
+      "department": "Finance"
+    },
+    {
+      "status": "Medium",
+      "nameUser": "Anthony J",
+      "description": "Anthony J has applied for leave and needs approval, click for more details",
+      "applyTime": "1970-01-01T00:00:00.000Z",
+      "department": "Aplikasi"
+    },
+    {
+      "status": "Urgent",
+      "nameUser": "Candra Kur",
+      "description": "Candra Kur has applied for leave and needs approval, click for more details",
+      "applyTime": "1970-01-01T00:00:00.000Z",
+      "department": "Finance"
+    },
+    {
+      "status": "Medium",
+      "nameUser": "Anthony J",
+      "description": "Anthony J has applied for leave and needs approval, click for more details",
+      "applyTime": "1970-01-01T00:00:00.000Z",
+      "department": "Aplikasi"
+    },
+    {
+      "status": "Urgent",
+      "nameUser": "Candra Kur",
+      "description": "Candra Kur has applied for leave and needs approval, click for more details",
+      "applyTime": "1970-01-01T00:00:00.000Z",
+      "department": "Aplikasi"
+    },
+    {
+      "status": "Medium",
+      "nameUser": "Anthony J",
+      "description": "Anthony J has applied for leave and needs approval, click for more details",
+      "applyTime": "1970-01-01T00:00:00.000Z",
+      "department": "Aplikasi"
+    },
+    {
+      "status": "Urgent",
+      "nameUser": "Candra Kur",
+      "description": "Candra Kur has applied for leave and needs approval, click for more details",
+      "applyTime": "1970-01-01T00:00:00.000Z",
+      "department": "Aplikasi"
+    },
+    {
+      "status": "Medium",
+      "nameUser": "Anthony J",
+      "description": "Anthony J has applied for leave and needs approval, click for more details",
+      "applyTime": "1970-01-01T00:00:00.000Z",
+      "department": "Aplikasi"
+    },
+    {
+      "status": "Urgent",
+      "nameUser": "Candra Kur",
+      "description": "Candra Kur has applied for leave and needs approval, click for more details",
+      "applyTime": "1970-01-01T00:00:00.000Z",
+      "department": "Aplikasi"
+    },
+    {
+      "status": "Medium",
+      "nameUser": "Anthony J",
+      "description": "Anthony J has applied for leave and needs approval, click for more details",
+      "applyTime": "1970-01-01T00:00:00.000Z",
+      "department": "Aplikasi"
+    },
+    {
+      "status": "Urgent",
+      "nameUser": "Candra Kur",
+      "description": "Candra Kur has applied for leave and needs approval, click for more details",
+      "applyTime": "1970-01-01T00:00:00.000Z",
+      "department": "Aplikasi"
+    },
+    {
+      "status": "Medium",
+      "nameUser": "Anthony J",
+      "description": "Anthony J has applied for leave and needs approval, click for more details",
+      "applyTime": "1970-01-01T00:00:00.000Z",
+      "department": "Aplikasi"
+    },
+    {
+      "status": "Urgent",
+      "nameUser": "Candra Kur",
+      "description": "Candra Kur has applied for leave and needs approval, click for more details",
+      "applyTime": "1970-01-01T00:00:00.000Z",
+      "department": "Aplikasi"
+    },
+    {
+      "status": "Medium",
+      "nameUser": "Anthony J",
+      "description": "Anthony J has applied for leave and needs approval, click for more details",
+      "applyTime": "1970-01-01T00:00:00.000Z",
+      "department": "Aplikasi"
+    },
+    {
+      "status": "Urgent",
+      "nameUser": "Candra Kur",
+      "description": "Candra Kur has applied for leave and needs approval, click for more details",
+      "applyTime": "1970-01-01T00:00:00.000Z",
+      "department": "Aplikasi"
+    },
+    {
+      "status": "Medium",
+      "nameUser": "Anthony J",
+      "description": "Anthony J has applied for leave and needs approval, click for more details",
+      "applyTime": "1970-01-01T00:00:00.000Z",
+      "department": "Aplikasi"
+    },
+    {
+      "status": "Urgent",
+      "nameUser": "Candra Kur",
+      "description": "Candra Kur has applied for leave and needs approval, click for more details",
+      "applyTime": "1970-01-01T00:00:00.000Z",
+      "department": "Aplikasi"
+    },
+    {
+      "status": "Medium",
+      "nameUser": "Anthony J",
+      "description": "Anthony J has applied for leave and needs approval, click for more details",
+      "applyTime": "1970-01-01T00:00:00.000Z",
+      "department": "Aplikasi"
+    },
+    {
+      "status": "Urgent",
+      "nameUser": "Candra Kur",
+      "description": "Candra Kur has applied for leave and needs approval, click for more details",
+      "applyTime": "1970-01-01T00:00:00.000Z",
+      "department": "Aplikasi"
+    },
+    {
+      "status": "Medium",
+      "nameUser": "Anthony J",
+      "description": "Anthony J has applied for leave and needs approval, click for more details",
+      "applyTime": "1970-01-01T00:00:00.000Z",
+      "department": "Aplikasi"
+    }
+  ]
+}

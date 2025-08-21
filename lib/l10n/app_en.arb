@@ -1,0 +1,19 @@
+{
+    "onboarding_title": "Welcome \n E-Approval Mobile",
+    "welcome_to_kb": "Welcome to",
+    "error_nip": "*NIP cannot be empty",
+    "error_pass": "*Password cannot be empty",
+    "forgot_text":"Forgot Password",
+    "forgot_desc":"This message will be sent to your email for verification forgot password in the form of a link. Please check your email now",
+    "email":"Input E-Mail",
+    "verif_email":"Send Verification Email",
+    "sign_in": "Sign In",
+    "nip_text": "NIP/ID Employee",
+    "enter_pass": "Enter Your Password",
+    "greeting_text": "Good Evening",
+    "approval_text": "Approval Request",
+    "log_out": "Sign Out",
+    "description_approval": "Marcokolo has applied for leave and needs approval, click for more details",
+    "approve_text": "Approve",
+    "reject": "reject"
+}
